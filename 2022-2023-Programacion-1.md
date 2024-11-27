@@ -2,7 +2,7 @@
 
 ## Introducción
 
-Esta página detalla las metodologías y estrategias empleadas en la asignatura **Programación 1** ([mmasias/prg1-22-23](https://github.com/mmasias/prg1-22-23)) del curso académico 2022-2023, impartida por el profesor Manuel Masías. Este análisis se centra en cómo se gestionan tres aspectos fundamentales de la asignatura: la enseñanza teórica, el manejo de entregas y la evaluación de los estudiantes.
+Esta página detalla las metodologías y estrategias empleadas en la asignatura **Programación 1** ([mmasias/prg1-22-23](https://github.com/mmasias/prg1-22-23)) del curso académico 2022-2023, impartida por el profesor Manuel Masías. 
 
 ---
 
