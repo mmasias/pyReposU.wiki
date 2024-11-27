@@ -50,6 +50,7 @@ Esta página detalla las metodologías y estrategias empleadas en la asignatura 
 - **Comentarios y Revisión**:
   - El profesor revisa los PRs y utiliza los comentarios para proporcionar feedback detallado.
   - Los estudiantes tienen la oportunidad de mejorar sus entregas actualizando el PR con los cambios solicitados.
+  - También se emplearon (aunque poco) issues.
 
 - **Beneficio**:
   - Este enfoque fomenta la mejora iterativa, permitiendo a los estudiantes aprender y corregir sus errores en tiempo real.
