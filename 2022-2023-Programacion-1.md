@@ -2,97 +2,95 @@
 
 ## Introducción
 
-Esta página detalla las metodologías y estrategias empleadas en la asignatura **Programación 1** ([mmasias/prg1-22-23](https://github.com/mmasias/prg1-22-23)) del curso académico 2022-2023, impartida por el profesor Manuel Masías, utilizando GitHub como herramienta central de colaboración y entrega.
+Esta página detalla las metodologías y estrategias empleadas en la asignatura **Programación 1** ([mmasias/prg1-22-23](https://github.com/mmasias/prg1-22-23)) del curso académico 2022-2023, impartida por el profesor Manuel Masías. Este análisis se centra en cómo se gestionan tres aspectos fundamentales de la asignatura: la enseñanza teórica, el manejo de entregas y la evaluación de los estudiantes.
 
 ---
 
-## Metodologías y Estrategias Empleadas
+## 1. Enseñanza Teórica
 
-### 1. **Gestión Centralizada del Contenido del Curso**
-   - **Estructura del Repositorio**:
-     - El repositorio está bien estructurado, facilitando la navegación y la comprensión por parte de los estudiantes.
-       - **`docs`**: algo de documentación sobre el manejo de la consola y enunciado de algunos retos.
-       - **`retos`**: Ejercicios prácticos asignados a los estudiantes. Contiene soluciones a los propios retos añadidas por el profesor.
-       - **`temario`**: Contenido del curso, ejemplos de código y notas.
-       - **`images`**: Recursos visuales complementarios.
+### **Gestión Centralizada del Contenido**
+- **Estructura del Repositorio**:
+  - Todo el material del curso está organizado en un único repositorio, dividido en carpetas específicas:
+    - **`docs`**: Documentación sobre el manejo de la consola y enunciados de retos.
+    - **`retos`**: Ejercicios prácticos con soluciones añadidas por el profesor.
+    - **`temario`**: Material teórico, ejemplos de código y notas.
+    - **`images`**: Recursos visuales como diagramas y gráficos.
 
-   - **Estrategia**:
-     - El profesor centraliza todo el material del curso en el repositorio para que los estudiantes tengan acceso a contenido actualizado y bien organizado.
-     - Esto fomenta la autogestión del aprendizaje al permitir a los estudiantes consultar los recursos en cualquier momento.
+- **Estrategia**:
+  - Se fomenta la autogestión del aprendizaje al proporcionar un acceso centralizado al material del curso.
+  - Los estudiantes pueden revisar el contenido en cualquier momento, reforzando los conceptos aprendidos en clase.
 
-### 2. **Entrega y Seguimiento Mediante Pull Requests (PRs)**
-   - **Uso de PRs**:
-     - Los estudiantes crean un **fork** del repositorio original.
-     - Realizan los ejercicios o proyectos asignados en sus propios repositorios.
-     - Envían un **pull request** (PR) hacia la rama `2Review` del repositorio original para entregar su trabajo.
+### **Documentación y Recursos Adicionales**
+- **`README.md`**:
+  - Proporciona una visión general del curso, incluyendo:
+    - Objetivos de aprendizaje.
+    - Herramientas recomendadas (Git, GitHub, Visual Studio Code, PlantUML, etc.).
+    - Instrucciones claras para interactuar con el repositorio.
 
-   - **Retroalimentación en PRs**:
-     - El profesor revisa los PRs y utiliza los comentarios para proporcionar feedback detallado, identificando errores y sugiriendo mejoras.
+- **Uso de Diagramas**:
+  - PlantUML se utiliza para representar gráficamente conceptos clave, facilitando la comprensión.
 
-   - **Beneficios**:
-     - Facilita el seguimiento individualizado del progreso de cada estudiante.
-     - Crea un registro claro y organizado de las contribuciones.
+- **Impacto**:
+  - La combinación de teoría, ejemplos prácticos y recursos visuales ayuda a los estudiantes a consolidar sus conocimientos de programación.
 
-### 3. **Evaluación Colaborativa**
-   - **Comentarios en PRs**:
-     - Los PRs sirven como espacio de interacción entre el profesor y los estudiantes, permitiendo discusiones abiertas sobre las entregas.
-     - La retroalimentación es inmediata y pública dentro del contexto del PR.
+---
 
-   - **Enfoque**:
-     - Se fomenta la mejora iterativa: los estudiantes pueden realizar cambios en su código y actualizar el PR en base al feedback recibido.
+## 2. Manejo de Entregas
 
-### 4. **Documentación y Uso de Herramientas Adicionales**
-   - **Documentación en `README.md`**:
-     - Proporciona una descripción clara del curso, incluyendo:
-       - Objetivos del curso.
-       - Herramientas recomendadas (Git, GitHub, Visual Studio Code, PlantUML, etc.).
-       - Instrucciones para participar en el repositorio.
+### **Metodología de Entrega**
+- **Forks y Pull Requests**:
+  - Los estudiantes crean un fork del repositorio original para trabajar en los retos asignados.
+  - Una vez completados, envían un **Pull Request (PR)** a la rama `2Review` del repositorio principal.
 
-   - **Recursos Visuales**:
-     - Uso de diagramas y gráficos para complementar los conceptos del curso.
+- **Uso de PRs**:
+  - Los PRs permiten al profesor revisar cada entrega de manera individual.
+  - Sirven como registro transparente y organizado del progreso de cada estudiante.
 
-   - **Estrategia**:
-     - La documentación ayuda a los estudiantes a comprender tanto los contenidos técnicos como las expectativas del curso.
+### **Retroalimentación en PRs**
+- **Comentarios y Revisión**:
+  - El profesor revisa los PRs y utiliza los comentarios para proporcionar feedback detallado.
+  - Los estudiantes tienen la oportunidad de mejorar sus entregas actualizando el PR con los cambios solicitados.
 
-### 5. **Fomento de la Autonomía del Estudiante**
-   - **Proyectos Individuales y Retos**:
-     - Los estudiantes trabajan en retos alojados en la carpeta `retos`, que incluyen descripciones detalladas y objetivos claros.
-     - Los proyectos requieren que los estudiantes investiguen y apliquen conceptos aprendidos en clase.
+- **Beneficio**:
+  - Este enfoque fomenta la mejora iterativa, permitiendo a los estudiantes aprender y corregir sus errores en tiempo real.
 
-   - **Estrategia**:
-     - Este enfoque fomenta la autoexploración y la práctica activa de la programación, habilidades esenciales para el desarrollo profesional.
+---
+
+## 3. Evaluación
+
+### **Proceso de Evaluación**
+- **Comentarios en PRs**:
+  - Aunque los PRs se utilizan principalmente para feedback cualitativo, los estudiantes reciben comentarios sobre aspectos específicos del código.
+
+- **Notas Finales en Excel**:
+  - La evaluación cuantitativa (notas) se gestiona mediante un archivo Excel privado, donde se reúne toda la información del curso.
+  - Los estudiantes pueden consultar sus notas finales y parciales a través de un sistema controlado.
+
+### **Metodología de Evaluación**
+- **Componentes Evaluados**:
+  - **Entregas**: Basadas en la calidad del código, cumplimiento de requisitos y puntualidad.
+  - **Asistencia y Participación**: Evaluada a través de los commits realizados en fechas clave o tomada en clase.
+  - **Exámenes y Proyectos Finales**: Se califica con base en los criterios establecidos por el profesor.
+
+- **Sugerencias de Mejora**:
+  - Implementar herramientas de automatización como **GitHub Actions** para ejecutar pruebas automáticas en los PRs.
+  - Proporcionar retroalimentación inicial automática basada en estándares predefinidos (por ejemplo, linters o tests).
+
 ---
 
 ## Observaciones Clave
 
-1. **Eficiencia de la Gestión Mediante PRs**:
-   - La metodología basada en PRs simplifica la revisión y seguimiento de las entregas.
-   - Facilita la colaboración y permite a los estudiantes aprender de los comentarios recibidos.
+1. **Enseñanza Completa y Accesible**:
+   - La estructura del repositorio y la documentación proporcionan un marco sólido para el aprendizaje autónomo.
 
-2. **Falta de Automatización**:
-   - No se observa el uso de **GitHub Actions** u otras herramientas de automatización, lo que podría haber optimizado tareas repetitivas como la ejecución de pruebas automáticas.
+2. **Eficiencia en la Gestión de Entregas**:
+   - El uso de PRs garantiza un proceso claro y organizado para el seguimiento de las entregas.
 
-3. **Documentación Completa pero con Espacio para Mejoras**:
-   - La documentación está bien estructurada, pero podría incluir ejemplos más avanzados o casos prácticos específicos relacionados con problemas comunes o en relación con el manejo de github.
-
----
-
-## Propuestas de Mejora Basadas en el Análisis
-
-1. **Implementación de Automatización**:
-   - Configurar flujos de trabajo con GitHub Actions para ejecutar pruebas automáticas en los PRs.
-   - Proveer retroalimentación automática inicial antes de la revisión manual.
-
-2. **Incorporación de Métricas de Evaluación**:
-   - Agregar métricas en los PRs que permitan al profesor identificar patrones como frecuencia de commits, tamaño de los cambios o cumplimiento de estándares de código.
-
-3. **Expansión de la Documentación**:
-   - Añadir ejemplos prácticos con soluciones explicadas paso a paso.
-   - Incorporar más ejercicios que simulen situaciones reales del desarrollo de software.
+3. **Evaluación Centralizada pero Mejorable**:
+   - La gestión de notas en Excel funciona bien, pero podría complementarse con herramientas integradas para mayor automatización.
 
 ---
 
 ## Conclusión
 
-El repositorio [mmasias/prg1-22-23](https://github.com/mmasias/prg1-22-23) refleja una metodología bien diseñada para gestionar y evaluar el aprendizaje de los estudiantes en una asignatura introductoria de programación. Aunque el enfoque usado es efectivo, hay oportunidades claras para integrar más herramientas modernas y enfoques avanzados que complementen el proceso de enseñanza.
-
+El enfoque usado en **Programación 1** (2022-2023) es efectivo para enseñar los fundamentos de programación y gestionar entregas en un entorno colaborativo. Sin embargo, existen oportunidades para integrar herramientas modernas y mejorar la automatización, especialmente en las áreas de evaluación y automatización.
