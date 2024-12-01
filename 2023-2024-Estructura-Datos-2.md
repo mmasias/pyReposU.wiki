@@ -57,6 +57,7 @@ Esta página detalla las metodologías y estrategias empleadas en la asignatura 
 - **Elementos Clave**:
   - **Código**: Estructura, eficiencia y adherencia a las buenas prácticas.
   - **Progresión Individual**: Mejoras observadas en las entregas durante el curso.
+  - Como novedad cabe mencionar que algún alumno se animó a usar issues, los cuales son más utiles para resolver posibles dudas a muchos alumnos a la vez.
 
 - **Sugerencias de Mejora**:
   - Implementar **GitHub Actions** para automatizar la validación del código antes de la revisión manual.
