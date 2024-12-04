@@ -95,4 +95,4 @@ Esta página detalla las metodologías y estrategias empleadas en la asignatura 
 
 ## Conclusión
 
-El enfoque usado en **Ingeniería del Software 1** (2022-2023) destaca por su claridad en la organización del contenido y la implementación de estrategias de trabajo colaborativo. 
+El enfoque usado en **Ingeniería del Software 2** (2022-2023) destaca por su claridad en la organización del contenido y la implementación de estrategias de trabajo colaborativo. 
