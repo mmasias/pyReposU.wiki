@@ -40,7 +40,7 @@ Esta página detalla las metodologías y estrategias empleadas en la asignatura 
   - Los estudiantes realizan un **fork** del repositorio y trabajan en su fork.
   - lacarpeta de entregas contiene subcarpetas para las diferentes tareas del curso.
   - A medida que se realizan las tareas, las ramas de estudiantes son integradas al `main`.
-  - Para lostrabajos en grupo se emplean repos aparte uno por grupo donde los alumnos directamente trabajan.
+  - Para los trabajos en grupo se emplean repos aparte uno por grupo donde los alumnos directamente trabajan.
 
 ### **Retroalimentación y Revisión**
 - **Comentarios en los pull request**:
